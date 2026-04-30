@@ -1,6 +1,6 @@
 # Hi there, I'm Harry Sandhu 👋
 
-I’m a passionate software engineer currently studying computer science. With a knack for full-stack development, cybersecurity, and whitehat hacking, I thrive at the intersection of technology and innovation. I believe in the power of code to transform ideas into reality, and I’m always eager to explore new technologies and improve my skills.
+I’m a passionate software engineer that also has a BS in Computer Science. Currently pursuing my masters in Computer Engineering. With a knack for full-stack development, cybersecurity, and whitehat hacking, I thrive at the intersection of technology and innovation. I believe in the power of code to transform ideas into reality, and I’m always eager to explore new technologies and improve my skills.
 
 ### 🌟 About Me:
 - 🎓 Software Engineer, with a Bachelor's in Computer Science.
