@@ -1,72 +1,87 @@
-# Hi there, I'm Harry Sandhu 👋
+<h1 align="center">Harry Sandhu 👋</h1>
 
-I’m a passionate software engineer that also has a BS in Computer Science. Currently pursuing my masters in Computer Engineering. With a knack for full-stack development, cybersecurity, and whitehat hacking, I thrive at the intersection of technology and innovation. I believe in the power of code to transform ideas into reality, and I’m always eager to explore new technologies and improve my skills.
+<p align="center"><strong>Software Engineer · Full-Stack Developer · Independent App & Game Creator</strong></p>
 
-### 🌟 About Me:
-- 🎓 Software Engineer, with a Bachelor's in Computer Science.
-- 💻 Full-stack developer with experience in Java, Perl, Python, and more.
-- 🔐 Cybersecurity enthusiast and whitehat hacker.
-- ☁️ Experienced with AWS and cloud technologies.
-- 🛠️ Skilled in JavaScript, Ruby, React, Redux, CSS3, and various databases.
-- 🎨 Over two decades of experience with Photoshop and Illustrator.
-
-### 🌱 I’m Currently Learning:
-- Advanced cybersecurity techniques.
-- New frameworks and technologies to expand my full-stack skills.
-
-### 🎯 My Goals:
-- To contribute to open-source projects and collaborate with other developers.
-- To constantly learn and grow in the field of software engineering.
-
-### 📫 How to Reach Me:
-- Email: me@harrysandhu.tech
-
-### 🛠️ Languages and Tools:
-
-<p align="left">
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" alt="firebase" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="aws" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.javascript.com/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain-wordmark.svg" alt="ruby" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/react/react-original.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://redux.js.org/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/></a>
-  <a href="https://sequelize.org/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/sequelize/sequelize-original.svg" alt="sequelize" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://azure.microsoft.com/en-us/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/></a>
-  <a href="https://flutter.dev/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/photoshop.html" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/photoshop/photoshop-plain.svg" alt="photoshop" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/illustrator.html" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/illustrator/illustrator-plain.svg" alt="illustrator" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/aftereffects.html" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/aftereffects/aftereffects-plain.svg" alt="after effects" width="40" height="40"/></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1400&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Welcome+to+Sandhu+Software;Reliable+backends.+Creative+frontends.;Security%2C+simulation%2C+and+sound;From+working+code+to+published+apps" alt="Harry Sandhu — software, simulation, security, and sound" />
 </p>
+
+<p align="center">
+  <a href="https://sandhusoftware.com">🌐 Portfolio</a> ·
+  <a href="https://play.google.com/store/apps/dev?id=8529102782609623336">📱 Google Play</a> ·
+  <a href="https://github.com/hsandhu01?tab=repositories">💻 Repositories</a> ·
+  <a href="mailto:me@harrysandhu.tech">✉️ Contact</a>
+</p>
+
+## About Me
+
+I build software that connects careful engineering with creative experiences: durable simulation backends, browser-based security tools, interactive scientific models, and published Android apps.
+
+- 🎓 **B.S. in Computer Science**
+- 💻 **App Academy — Software Engineering program graduate**
+- 📚 **Currently pursuing a master's in Computer Engineering**
+- 🔐 Interested in cybersecurity, ethical hacking, and secure software design.
+- 🎨 Over two decades of experience with Photoshop and Illustrator.
+- 🤝 Open to engineering opportunities, open-source contributions, and thoughtful collaborations.
+
+## Selected Engineering Projects
+
+Eight projects spanning systems, security, data, and creative computing. Their repositories document implementation details, verification, and limitations.
+
+| Project | What I built | Engineering focus |
+| :--- | :--- | :--- |
+| **[Simulation Runtime](https://github.com/hsandhu01/simulation-runtime)** | An authoritative multiplayer service for turn-based market simulations. | Node.js, transactional SQLite, idempotent commands, SSE reconnect recovery, event replay, and operational metrics. |
+| **[Venture Lab](https://github.com/hsandhu01/venture-lab-portfolio)** | An entrepreneurship simulation with an economy editor and replay console. | Deterministic simulation, shared runtime, worker-based evaluations, SQLite persistence, and optional validated AI scenario proposals. |
+| **[Release Ledger](https://github.com/hsandhu01/release-ledger)** | A command-line tool for evaluating staged release decisions from request samples. | Python, SQLite transactions, error and latency gates, revision checks, and hash-chained audit records. |
+| **[Signal Harbor](https://github.com/hsandhu01/signal-harbor)** | A browser-local analytics workspace for retention, conversion funnels, and experiment comparisons. | CSV validation, Web Workers, cohort maturity rules, Wilson intervals, and aggregate exports. |
+| **[Old Brass Brains](https://github.com/hsandhu01/old-brass-brains)** | An interactive reconstruction of a mechanical tide-predicting computer. | TypeScript, harmonic prediction, NOAA data integration, least-squares analysis, and animated mechanical visualization. |
+| **[Aviarium](https://github.com/hsandhu01/aviarium)** | A procedural field guide to imaginary songbirds with physically modeled voices. | Nonlinear dynamics, Runge–Kutta integration, AudioWorklets, synthesis workers, seeded worlds, and generated SVG art. |
+| **[PacketLens](https://github.com/hsandhu01/packet-lens)** | A network traffic visualization prototype connecting packet capture to a 3D interface. | Python, Scapy, Flask-SocketIO, React, TypeScript, and Three.js. |
+| **[GhostVault](https://github.com/hsandhu01/ghost-vault)** | A file-sharing prototype that encrypts files in the browser before upload. | Web Crypto API, AES-256-GCM, random IVs, React, and Node.js. |
+
+<p align="center">
+  <a href="https://venture-lab-hsandhu.sandhu007.chatgpt.site">▶ Venture Lab demo</a> ·
+  <a href="https://hsandhu01.github.io/old-brass-brains/">🌊 Tide machine</a> ·
+  <a href="https://hsandhu01.github.io/aviarium/">🐦 Explore Aviarium</a>
+</p>
+
+## Published on Google Play
+
+| App | Experience |
+| :--- | :--- |
+| **[Moonhook: Fish the Stars](https://play.google.com/store/apps/details?id=com.sandhusoftware.moonhook)** | A one-finger fishing game with collectible fish, multiple waters, boss encounters, gear upgrades, and on-device progression. |
+| **[Threshold: Deep Meditation](https://play.google.com/store/apps/details?id=com.sandhusoftware.threshold)** | An offline listening app with on-device audio synthesis, layered sound, a live mixer, background playback, and a journal. |
+
+[Explore Sandhu Software on Google Play →](https://play.google.com/store/apps/dev?id=8529102782609623336)
+
+## Languages & Tools
+
+**Languages:** JavaScript · TypeScript · Python · Java · Ruby · Perl · SQL · HTML · CSS  
+**Applications:** React · Redux · Node.js · Express · Flutter · Flask  
+**Systems & Data:** SQLite · PostgreSQL · MySQL · MongoDB · Sequelize · Firebase · Git  
+**Cloud:** AWS · Azure  
+**Creative Computing:** Three.js · Web Audio · Canvas · SVG · Photoshop · Illustrator · After Effects
+
+## GitHub Activity
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="Harry Sandhu's GitHub statistics, generated daily with GitHub Actions" />
+</p>
+
+<details>
+  <summary><strong>Languages across my public repositories</strong></summary>
+
+  <br />
+  <img src="./profile/top-langs.svg" alt="Language distribution across public repositories; not a measure of proficiency" />
+
+</details>
+
+The green contribution calendar below shows my activity over time. The cards above are generated daily and saved in this repository.
 
 ---
-<p align="center"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hsandhu01&theme=dracula" alt="hsandhu01" /></a> 
-</p>
-<p align="center">
-  
-  <a href="https://github.com/hsandhu01/github-readme-stats">
-    <img height=200 src="https://github-readme-stats.vercel.app/api?username=hsandhu01" />
-  </a>
-  <a href="https://github.com/hsandhu01/convoychat">
-    <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs?username=hsandhu01&layout=compact&langs_count=8&card_width=320" />
-  </a>
-  <a href="https://git.io/streak-stats">
-    <img height=200 src="https://streak-stats.demolab.com/?user=hsandhu01" />
-  </a>
-</p>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=hsandhu01&color=green">
-    <img src="https://komarev.com/ghpvc/?username=hsandhu01&color=green" alt="Profile Views" height=30 />
-  </a>
+  <strong>Have something interesting to build?</strong><br />
+  <a href="mailto:me@harrysandhu.tech">me@harrysandhu.tech</a> ·
+  <a href="https://sandhusoftware.com">sandhusoftware.com</a>
 </p>
-
-
-⭐️ From [Hsandhu01](https://github.com/hsandhu01)
