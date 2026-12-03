@@ -1,72 +1,74 @@
-# Hi there, I'm Harry Sandhu 👋
+[![Harry Sandhu — Engineering Observatory](assets/observatory.svg)](https://sandhusoftware.com)
 
-I’m a passionate software engineer that also has a BS in Computer Science. Currently pursuing my masters in Computer Engineering. With a knack for full-stack development, cybersecurity, and whitehat hacking, I thrive at the intersection of technology and innovation. I believe in the power of code to transform ideas into reality, and I’m always eager to explore new technologies and improve my skills.
+<a href="https://sandhusoftware.com">Portfolio ↗</a> · <a href="https://play.google.com/store/apps/dev?id=8529102782609623336">Google Play ↗</a> · <a href="mailto:me@harrysandhu.tech">Contact ↗</a>
 
-### 🌟 About Me:
-- 🎓 Software Engineer, with a Bachelor's in Computer Science.
-- 💻 Full-stack developer with experience in Java, Perl, Python, and more.
-- 🔐 Cybersecurity enthusiast and whitehat hacker.
-- ☁️ Experienced with AWS and cloud technologies.
-- 🛠️ Skilled in JavaScript, Ruby, React, Redux, CSS3, and various databases.
-- 🎨 Over two decades of experience with Photoshop and Illustrator.
+I build systems you can inspect, simulations you can experiment with, and software you can use.
 
-### 🌱 I’m Currently Learning:
-- Advanced cybersecurity techniques.
-- New frameworks and technologies to expand my full-stack skills.
+## 01 / Selected work
 
-### 🎯 My Goals:
-- To contribute to open-source projects and collaborate with other developers.
-- To constantly learn and grow in the field of software engineering.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/hsandhu01/simulation-runtime"><img src="assets/simulation-runtime.svg" alt="Simulation Runtime: A retry should never charge twice." width="100%"></a><br><a href="https://github.com/hsandhu01/simulation-runtime">Inspect the system ↗</a> · <a href="https://github.com/hsandhu01/simulation-runtime">Source ↗</a></td>
+<td width="50%" valign="top"><a href="https://hsandhu01.github.io/old-brass-brains/"><img src="assets/old-brass-brains.svg" alt="Old Brass Brains: An analog tide computer, rebuilt." width="100%"></a><br><a href="https://hsandhu01.github.io/old-brass-brains/">Turn the crank ↗</a> · <a href="https://github.com/hsandhu01/old-brass-brains">Source ↗</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://hsandhu01.github.io/aviarium/"><img src="assets/aviarium.svg" alt="Aviarium: Imaginary birds. Physically modeled voices." width="100%"></a><br><a href="https://hsandhu01.github.io/aviarium/">Play the instrument ↗</a> · <a href="https://github.com/hsandhu01/aviarium">Source ↗</a></td>
+<td width="50%" valign="top"><a href="https://venture-lab-hsandhu.sandhu007.chatgpt.site"><img src="assets/venture-lab-portfolio.svg" alt="Venture Lab: One seed. Every decision reproducible." width="100%"></a><br><a href="https://venture-lab-hsandhu.sandhu007.chatgpt.site">Try the simulation ↗</a> · <a href="https://github.com/hsandhu01/venture-lab-portfolio">Source ↗</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/hsandhu01/signal-harbor"><img src="assets/signal-harbor.svg" alt="Signal Harbor: Know who had time to come back." width="100%"></a><br><a href="https://github.com/hsandhu01/signal-harbor">Explore the source ↗</a> · <a href="https://github.com/hsandhu01/signal-harbor">Source ↗</a></td>
+<td width="50%" valign="top"><a href="https://github.com/hsandhu01/release-ledger"><img src="assets/release-ledger.svg" alt="Release Ledger: Make rollout decisions inspectable." width="100%"></a><br><a href="https://github.com/hsandhu01/release-ledger">Inspect the policy ↗</a> · <a href="https://github.com/hsandhu01/release-ledger">Source ↗</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/hsandhu01/ghost-vault"><img src="assets/ghost-vault.svg" alt="GhostVault: Encrypt before the upload begins." width="100%"></a><br><a href="https://github.com/hsandhu01/ghost-vault">Inspect the encryption ↗</a> · <a href="https://github.com/hsandhu01/ghost-vault">Source ↗</a></td>
+<td width="50%" valign="top"><a href="https://github.com/hsandhu01/packet-lens"><img src="assets/packet-lens.svg" alt="PacketLens: Give invisible traffic a visible shape." width="100%"></a><br><a href="https://github.com/hsandhu01/packet-lens">Explore the source ↗</a> · <a href="https://github.com/hsandhu01/packet-lens">Source ↗</a></td>
+</tr>
+</table>
 
-### 📫 How to Reach Me:
-- Email: me@harrysandhu.tech
+## 02 / Experiment of the week
 
-### 🛠️ Languages and Tools:
+<!-- WEEK:START -->
 
-<p align="left">
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" alt="firebase" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="aws" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://www.javascript.com/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain-wordmark.svg" alt="ruby" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/react/react-original.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://redux.js.org/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" target="_blank"><img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/></a>
-  <a href="https://sequelize.org/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/sequelize/sequelize-original.svg" alt="sequelize" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://azure.microsoft.com/en-us/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/></a>
-  <a href="https://flutter.dev/" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/photoshop.html" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/photoshop/photoshop-plain.svg" alt="photoshop" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/illustrator.html" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/illustrator/illustrator-plain.svg" alt="illustrator" width="40" height="40"/></a>
-  <a href="https://www.adobe.com/products/aftereffects.html" target="_blank"><img src="https://github.com/devicons/devicon/raw/master/icons/aftereffects/aftereffects-plain.svg" alt="after effects" width="40" height="40"/></a>
-</p>
+### What happens when you remove the moon?
+
+Open **Old Brass Brains**, choose San Francisco, and disengage a wheel. Each wheel contributes one harmonic to the sum. Watch the trace change.
+
+[Enter the experiment ↗](https://hsandhu01.github.io/old-brass-brains/) · [Inspect the prediction tests](https://github.com/hsandhu01/old-brass-brains/blob/main/test/predict.test.ts)
+
+<!-- WEEK:END -->
+
+<sub>The header plots the project’s NOAA prediction test fixture for San Francisco, June 1–3, 2019. Historical reference data, not a live forecast.</sub>
+
+## 03 / One command. One effect.
+
+![Local benchmark: 9,600 unique decisions; 50 duplicate receipts; 200 matching audits](assets/field-report.svg)
+
+A player submits a move. The server saves it. The connection drops before the reply arrives.
+
+I commit the receipt, event, and resulting state in one SQLite transaction. Retrying the same command returns the original receipt; reconnecting clients recover missed events.
+
+[Inspect the transaction](https://github.com/hsandhu01/simulation-runtime/blob/main/src/store.mjs) · [Read the benchmark](https://github.com/hsandhu01/simulation-runtime/blob/main/reports/load-200.json)
+
+<sub>Local loopback workload with 25 room workers; 200 total rooms processed, not 200 simultaneous rooms. This is not a production-capacity claim.</sub>
+
+## 04 / On Google Play
+
+[![Moonhook — Google Play](assets/moonhook.svg)](https://play.google.com/store/apps/details?id=com.sandhusoftware.moonhook)
+
+[![Threshold — Google Play](assets/threshold.svg)](https://play.google.com/store/apps/details?id=com.sandhusoftware.threshold)
+
+## 05 / In the workshop
+
+![Public contribution calendar](assets/contributions.svg)
+
+<!-- ACTIVITY:START -->
+Contribution snapshot: December 2, 2026. Recent activity will appear after the first successful refresh.
+<!-- ACTIVITY:END -->
+
+## 06 / Background
+
+B.S. in Computer Science · Full-Stack Software Engineering Certificate, App Academy · Currently pursuing a master’s in Computer Engineering.
 
 ---
-<p align="center"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hsandhu01&theme=dracula" alt="hsandhu01" /></a> 
-</p>
-<p align="center">
-  
-  <a href="https://github.com/hsandhu01/github-readme-stats">
-    <img height=200 src="https://github-readme-stats.vercel.app/api?username=hsandhu01" />
-  </a>
-  <a href="https://github.com/hsandhu01/convoychat">
-    <img height=200 src="https://github-readme-stats.vercel.app/api/top-langs?username=hsandhu01&layout=compact&langs_count=8&card_width=320" />
-  </a>
-  <a href="https://git.io/streak-stats">
-    <img height=200 src="https://streak-stats.demolab.com/?user=hsandhu01" />
-  </a>
-</p>
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=hsandhu01&color=green">
-    <img src="https://komarev.com/ghpvc/?username=hsandhu01&color=green" alt="Profile Views" height=30 />
-  </a>
-</p>
-
-
-⭐️ From [Hsandhu01](https://github.com/hsandhu01)
+**Harry Sandhu** · Engineering Observatory
