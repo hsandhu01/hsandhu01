@@ -3,6 +3,12 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '19 9 * * *'
+  # Also run when the refresh logic changes, so a new version fills the README right away.
+  push:
+    branches: [main]
+    paths:
+      - scripts/**
+      - .github/workflows/refresh-profile.yml
 permissions:
   contents: write
 concurrency:
@@ -16,7 +22,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Refresh assets
+      - name: Test refresh logic
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Refresh README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: hsandhu01
@@ -25,7 +33,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets/contributions.svg
+          git add README.md
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh Observatory activity'
             git push
