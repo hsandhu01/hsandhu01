@@ -63,6 +63,10 @@ I commit the receipt, event, and resulting state in one SQLite transaction. Retr
 Latest public repository activity, refreshed daily.
 
 <!-- ACTIVITY:START -->
+- 2026-12-03 · Created a ref in [hsandhu01/common-hours](https://github.com/hsandhu01/common-hours)
+- 2026-12-02 · Created a ref in [hsandhu01/signal-harbor](https://github.com/hsandhu01/signal-harbor)
+- 2026-12-02 · Created a ref in [hsandhu01/simulation-runtime](https://github.com/hsandhu01/simulation-runtime)
+- 2026-12-02 · Created a ref in [hsandhu01/release-ledger](https://github.com/hsandhu01/release-ledger)
 <!-- ACTIVITY:END -->
 
 ## 06 / Background
