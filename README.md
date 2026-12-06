@@ -63,10 +63,10 @@ I commit the receipt, event, and resulting state in one SQLite transaction. Retr
 Latest public repository activity, refreshed daily.
 
 <!-- ACTIVITY:START -->
+- 2026-12-04 · Created a ref in [hsandhu01/knockline](https://github.com/hsandhu01/knockline)
 - 2026-12-05 · Pushed code in [hsandhu01/venture-lab-portfolio](https://github.com/hsandhu01/venture-lab-portfolio)
 - 2026-12-05 · Pushed code in [hsandhu01/packet-lens](https://github.com/hsandhu01/packet-lens)
 - 2026-12-05 · Pushed code in [hsandhu01/NebulaWing_Squadron](https://github.com/hsandhu01/NebulaWing_Squadron)
-- 2026-12-05 · Pushed code in [hsandhu01/ghost-vault](https://github.com/hsandhu01/ghost-vault)
 <!-- ACTIVITY:END -->
 
 ## 06 / Background
