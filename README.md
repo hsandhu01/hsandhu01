@@ -28,11 +28,11 @@ I build systems you can inspect, simulations you can experiment with, and softwa
 ## 02 / Experiment of the week
 
 <!-- WEEK:START -->
-### Replay a business decision
+### What happens when you remove the moon?
 
-Play a seeded market in **Venture Lab**, then open the flight recorder and rebuild every day from the same seed and decisions.
+Open **Old Brass Brains**, choose San Francisco, and disengage a wheel. Each wheel contributes one harmonic to the sum. Watch the trace change.
 
-[Enter the experiment ↗](https://hsandhu01.github.io/venture-lab-portfolio/) · [Inspect the source](https://github.com/hsandhu01/venture-lab-portfolio)
+[Enter the experiment ↗](https://hsandhu01.github.io/old-brass-brains/) · [Inspect the prediction tests](https://github.com/hsandhu01/old-brass-brains/blob/main/test/predict.test.ts)
 <!-- WEEK:END -->
 
 <sub>The header plots the project’s NOAA prediction test fixture for San Francisco, June 1–3, 2019. Historical reference data, not a live forecast.</sub>
@@ -63,10 +63,10 @@ I commit the receipt, event, and resulting state in one SQLite transaction. Retr
 Latest public repository activity, refreshed daily.
 
 <!-- ACTIVITY:START -->
+- 2026-12-05 · Pushed code in [hsandhu01/field-beacon](https://github.com/hsandhu01/field-beacon)
 - 2026-12-04 · Created a ref in [hsandhu01/knockline](https://github.com/hsandhu01/knockline)
 - 2026-12-05 · Pushed code in [hsandhu01/venture-lab-portfolio](https://github.com/hsandhu01/venture-lab-portfolio)
 - 2026-12-05 · Pushed code in [hsandhu01/packet-lens](https://github.com/hsandhu01/packet-lens)
-- 2026-12-05 · Pushed code in [hsandhu01/NebulaWing_Squadron](https://github.com/hsandhu01/NebulaWing_Squadron)
 <!-- ACTIVITY:END -->
 
 ## 06 / Background
