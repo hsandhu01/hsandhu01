@@ -28,11 +28,11 @@ I build systems you can inspect, simulations you can experiment with, and softwa
 ## 02 / Experiment of the week
 
 <!-- WEEK:START -->
-### What happens when you remove the moon?
+### Give an imaginary bird a voice
 
-Open **Old Brass Brains**, choose San Francisco, and disengage a wheel. Each wheel contributes one harmonic to the sum. Watch the trace change.
+Open the syrinx pad in **Aviarium** and change tension while keeping pressure steady. Listen for the pitch change.
 
-[Enter the experiment ↗](https://hsandhu01.github.io/old-brass-brains/) · [Inspect the prediction tests](https://github.com/hsandhu01/old-brass-brains/blob/main/test/predict.test.ts)
+[Enter the experiment ↗](https://hsandhu01.github.io/aviarium/) · [Inspect the source](https://github.com/hsandhu01/aviarium)
 <!-- WEEK:END -->
 
 <sub>The header plots the project’s NOAA prediction test fixture for San Francisco, June 1–3, 2019. Historical reference data, not a live forecast.</sub>
