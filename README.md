@@ -28,11 +28,11 @@ I build systems you can inspect, simulations you can experiment with, and softwa
 ## 02 / Experiment of the week
 
 <!-- WEEK:START -->
-### Give an imaginary bird a voice
+### Replay a business decision
 
-Open the syrinx pad in **Aviarium** and change tension while keeping pressure steady. Listen for the pitch change.
+Play a seeded market in **Venture Lab**, then open the flight recorder and rebuild every day from the same seed and decisions.
 
-[Enter the experiment ↗](https://hsandhu01.github.io/aviarium/) · [Inspect the source](https://github.com/hsandhu01/aviarium)
+[Enter the experiment ↗](https://hsandhu01.github.io/venture-lab-portfolio/) · [Inspect the source](https://github.com/hsandhu01/venture-lab-portfolio)
 <!-- WEEK:END -->
 
 <sub>The header plots the project’s NOAA prediction test fixture for San Francisco, June 1–3, 2019. Historical reference data, not a live forecast.</sub>
