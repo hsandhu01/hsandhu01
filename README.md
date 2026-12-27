@@ -8,6 +8,9 @@ I build systems you can inspect, simulations you can experiment with, and softwa
 
 <table>
 <tr>
+<td colspan="2" valign="top"><a href="https://github.com/hsandhu01/renewal-desk"><img src="assets/renewal-desk.svg" alt="Renewal Desk: A crash should never charge a customer twice." width="100%"></a><br><a href="https://github.com/hsandhu01/renewal-desk">Explore the billing system ↗</a> · <a href="https://github.com/hsandhu01/renewal-desk/blob/main/server/src/billing.ts">Inspect the payment flow ↗</a></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/hsandhu01/simulation-runtime"><img src="assets/simulation-runtime.svg" alt="Simulation Runtime: A retry should never charge twice." width="100%"></a><br><a href="https://github.com/hsandhu01/simulation-runtime">Inspect the system ↗</a></td>
 <td width="50%" valign="top"><a href="https://hsandhu01.github.io/old-brass-brains/"><img src="assets/old-brass-brains.svg" alt="Old Brass Brains: An analog tide computer, rebuilt." width="100%"></a><br><a href="https://hsandhu01.github.io/old-brass-brains/">Turn the crank ↗</a> · <a href="https://github.com/hsandhu01/old-brass-brains">Source ↗</a></td>
 </tr>
