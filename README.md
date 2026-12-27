@@ -1,6 +1,6 @@
 [![Harry Sandhu — Engineering Observatory](assets/observatory.svg)](https://sandhusoftware.com)
 
-<a href="https://sandhusoftware.com">Portfolio ↗</a> · <a href="https://play.google.com/store/apps/dev?id=8529102782609623336">Google Play ↗</a> · <a href="mailto:me@harrysandhu.tech">Contact ↗</a>
+<a href="https://sandhusoftware.com">Portfolio ↗</a> · <a href="https://play.google.com/store/apps/dev?id=8529102782609623336">Google Play ↗</a> · <a href="mailto:admin@sandhusoftware.com">Contact ↗</a>
 
 I build systems you can inspect, simulations you can experiment with, and software you can use.
 
@@ -60,6 +60,8 @@ I commit the receipt, event, and resulting state in one SQLite transaction. Retr
 <td width="50%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.sandhusoftware.threshold"><img src="assets/threshold.svg" alt="Threshold on Google Play: Deep Meditation" width="100%"></a></td>
 </tr>
 </table>
+
+Also live: [Hindsight](https://play.google.com/store/apps/details?id=com.sandhusoftware.hindsight) · [Tag End](https://play.google.com/store/apps/details?id=com.sandhusoftware.tagend) · [Origami Storm](https://play.google.com/store/apps/details?id=com.sandhusoftware.origamistorm) · [Ink & Blacktop](https://play.google.com/store/apps/details?id=com.sandhusoftware.inkblacktop) · [Top Bins](https://play.google.com/store/apps/details?id=com.sandhusoftware.topbins) · [Brimful](https://play.google.com/store/apps/details?id=com.sandhusoftware.brimful) · [Totterdeck](https://play.google.com/store/apps/details?id=com.sandhusoftware.totterdeck)
 
 ## 05 / In the workshop
 
